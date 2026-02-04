@@ -49,7 +49,7 @@ Visualizations play a key role in interpreting the data. The following plots are
 ## 8. Conclusion
 This EDA confirms that the Iris dataset is balanced and relatively clean. The analysis highlights that petal dimensions are the most discriminative features for classifying the species. Understanding these relationships is crucial before training any classification model.
 
-## 9.ow to Run the Project
+## 9.How to Run the Project
 To reproduce this analysis on your local machine:
 
 1.  **Clone the Repository**:
